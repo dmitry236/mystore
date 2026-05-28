@@ -1,0 +1,42 @@
+/* Дополнительные стили поверх Bootstrap */
+
+/* Адаптивность для карточек */
+.card {
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Для мобильных устройств */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+}
+
+/* Кастомные кнопки */
+.btn-primary {
+    background-color: #ff6b35;
+    border-color: #ff6b35;
+}
+.btn-primary:hover {
+    background-color: #e55a2b;
+    border-color: #e55a2b;
+}
+
+/* Стили для счетчика корзины */
+#cartCount {
+    font-size: 0.7rem;
+    margin-left: 5px;
+}
